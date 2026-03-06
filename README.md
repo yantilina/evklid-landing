@@ -2,6 +2,9 @@
 
 Учебный проект адаптивной верстки сайта по макету Figma.
 
+## Live Demo
+https://yantilina.github.io/evklid-landing/
+
 ## Стек
 
 - HTML
